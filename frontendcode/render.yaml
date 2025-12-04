@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: sidereal-aldrin
+    env: node
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    plan: free
+    branch: main
+    numInstances: 1
+    autoDeploy: true
